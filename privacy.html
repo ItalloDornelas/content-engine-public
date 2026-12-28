@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Content Engine</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav><a href="index.html">Início</a> <a href="privacy.html">Privacidade</a> <a href="terms.html">Termos</a> <a class="lang" href="en/privacy.html">English</a></nav></header>
+<main>
+<h1>Política de Privacidade</h1>
+<p class="meta">Atualizada em 28/12/2026.</p>
+<p>O Content Engine é um aplicativo local operado por uma única pessoa, o dono do canal conectado. Ele <strong>usa os YouTube API Services</strong>. A <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a> também se aplica ao tratamento feito pelo Google.</p>
+
+<h2>Acesso pedido à conta Google</h2>
+<table>
+<tr><th>Escopo</th><th>Para quê</th></tr>
+<tr><td><code>youtube.readonly</code></td><td>Ler o canal, a lista de vídeos e dados públicos do YouTube.</td></tr>
+<tr><td><code>yt-analytics.readonly</code></td><td>Ler as métricas do próprio canal. Não pede relatórios de receita.</td></tr>
+<tr><td><code>youtube.upload</code></td><td>Enviar vídeos ao canal.</td></tr>
+<tr><td><code>youtube.force-ssl</code></td><td>Gerenciar o que acompanha a publicação: legendas, miniatura, playlist, visibilidade, agenda e comentário do canal. O escopo concede permissões mais amplas do que as usadas.</td></tr>
+</table>
+
+<h2>Dados acessados e guardados</h2>
+<ul>
+<li><strong>Autorização:</strong> tokens OAuth e o estado da conexão.</li>
+<li><strong>Canal próprio:</strong> identificador, nome, estatísticas, vídeos, metadados, visibilidade e relatórios de desempenho (visualizações, tempo de exibição, retenção, origens de tráfego, curtidas, comentários, compartilhamentos e inscritos).</li>
+<li><strong>Publicação:</strong> identificadores e links dos vídeos, o que foi enviado, o andamento de cada etapa e o comentário publicado. Para não repetir um comentário, o aplicativo lê os comentários do vídeo.</li>
+<li><strong>Dados públicos de terceiros:</strong> resultados de busca, títulos, datas, duração e contagens usados para escolher assuntos. <strong>Essa coleta está suspensa</strong>; parte dos dados antigos foi apagada e o restante aguarda revisão.</li>
+</ul>
+<p>Os arquivos ficam no computador do operador e o aplicativo não os criptografa. Resumos e números de desempenho também são anotados em um repositório privado no GitHub.</p>
+
+<h2>Uso e compartilhamento</h2>
+<p>Os dados servem só para publicar no canal, acompanhar o desempenho dele e escolher assuntos. Não são vendidos, não são usados em publicidade e não são publicados por este aplicativo como base de dados.</p>
+<p>O operador usa assistentes de inteligência artificial de terceiros, como o Claude (Anthropic) e o Codex (OpenAI), para operar o aplicativo e analisar os resultados. Os dados que esses assistentes leem, inclusive métricas do canal, são processados pelos respectivos fornecedores conforme os termos e as configurações da conta do operador. A documentação do projeto fica no GitHub. O Google recebe o que é enviado pelas APIs.</p>
+<p>O uso das informações recebidas das APIs do Google está sujeito à <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, incluindo os requisitos de Uso Limitado. O operador se obriga a fornecê-las a esses assistentes apenas para operar o aplicativo, nunca para treinar modelos. <strong>As configurações de treino e a conformidade dos fornecedores ainda não foram verificadas</strong>; conforme a configuração da conta, um fornecedor pode usar conversas para treino.</p>
+
+<h2>Retenção</h2>
+<p>Limites que o operador se obriga a cumprir:</p>
+<ul>
+<li>Dados públicos de terceiros, incluindo estatísticas: no máximo 30 dias.</li>
+<li>Métricas e estatísticas do próprio canal: enquanto necessárias, confirmando a cada 30 dias que a autorização continua válida.</li>
+<li>Outros dados do próprio canal obtidos pela API, como títulos e metadados: no máximo 30 dias, depois apagados ou atualizados.</li>
+<li>Tokens de autorização: enquanto necessários para a finalidade autorizada.</li>
+</ul>
+<p><strong>Estado atual:</strong> nem todos esses limites são cumpridos hoje. A exclusão é acionada manualmente pelo operador, e há dados antigos que ainda precisam ser revisados. O registro de publicação (o que foi enviado e os identificadores dos vídeos) é preservado como histórico e para evitar envio duplicado.</p>
+
+<h2>Revogação e exclusão</h2>
+<p>O acesso do aplicativo pode ser revogado em <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>. A revogação impede novas chamadas, mas não apaga por si só os arquivos já guardados.</p>
+<p>O operador, ou qualquer pessoa que se considere afetada, pode pedir a exclusão pelo e-mail abaixo. O operador responde e conclui a exclusão dos dados relacionados em até 7 dias corridos após o pedido ou a revogação, incluindo arquivos locais, cópias de segurança e anotações no repositório privado. O registro de publicação é mantido para evitar envio duplicado e é removido quando o pedido o incluir.</p>
+<p>Vídeos e comentários publicados no YouTube são apagados separadamente, no YouTube Studio.</p>
+
+<h2>Este site</h2>
+<p>São páginas estáticas, sem scripts, formulários, cookies próprios, análise de visitas ou anúncios. A hospedagem é do GitHub Pages, que pode registrar dados técnicos como o endereço IP, conforme a <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
+
+<h2>Contato e mudanças</h2>
+<p>Dúvidas, reclamações e pedidos sobre privacidade: <a href="mailto:dornelaszxd@gmail.com">dornelaszxd@gmail.com</a>. Mudanças nesta política aparecem nesta página com nova data.</p>
+</main>
+</body>
+</html>
