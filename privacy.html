@@ -10,8 +10,16 @@
 <header><nav><a href="index.html">Início</a> <a href="privacy.html">Privacidade</a> <a href="terms.html">Termos</a> <a class="lang" href="en/privacy.html">English</a></nav></header>
 <main>
 <h1>Política de Privacidade</h1>
-<p class="meta">Atualizada em 28/12/2026.</p>
+<p class="meta">Atualizada em 31/12/2026.</p>
 <p>O Content Engine é um aplicativo local operado por uma única pessoa, o dono do canal conectado. Ele <strong>usa os YouTube API Services</strong>. A <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a> também se aplica ao tratamento feito pelo Google.</p>
+
+<h2>Situação atual, em resumo</h2>
+<ul>
+<li>O aplicativo publica vídeos e lê o desempenho do <strong>canal do próprio operador</strong>.</li>
+<li>O monitor de vídeos de destaque <strong>não funciona com dados reais</strong>: há só um protótipo com dados inventados.</li>
+<li>A coleta de dados de outros canais está <strong>suspensa</strong>.</li>
+<li>Os prazos de retenção e exclusão <strong>ainda não são cumpridos por inteiro</strong>.</li>
+</ul>
 
 <h2>Acesso pedido à conta Google</h2>
 <table>
@@ -19,36 +27,37 @@
 <tr><td><code>youtube.readonly</code></td><td>Ler o canal, a lista de vídeos e dados públicos do YouTube.</td></tr>
 <tr><td><code>yt-analytics.readonly</code></td><td>Ler as métricas do próprio canal. Não pede relatórios de receita.</td></tr>
 <tr><td><code>youtube.upload</code></td><td>Enviar vídeos ao canal.</td></tr>
-<tr><td><code>youtube.force-ssl</code></td><td>Gerenciar o que acompanha a publicação: legendas, miniatura, playlist, visibilidade, agenda e comentário do canal. O escopo concede permissões mais amplas do que as usadas.</td></tr>
+<tr><td><code>youtube.force-ssl</code></td><td>Gerenciar o que acompanha a publicação: legendas, miniatura, playlist, visibilidade, agenda e comentário do canal. O escopo permite mais operações do que o aplicativo executa; ele executa somente as listadas aqui.</td></tr>
 </table>
 
 <h2>Dados acessados e guardados</h2>
-<ul>
-<li><strong>Autorização:</strong> tokens OAuth e o estado da conexão.</li>
-<li><strong>Canal próprio:</strong> identificador, nome, estatísticas, vídeos, metadados, visibilidade e relatórios de desempenho (visualizações, tempo de exibição, retenção, origens de tráfego, curtidas, comentários, compartilhamentos e inscritos).</li>
-<li><strong>Publicação:</strong> identificadores e links dos vídeos, o que foi enviado, o andamento de cada etapa e o comentário publicado. Para não repetir um comentário, o aplicativo lê os comentários do vídeo.</li>
-<li><strong>Dados públicos de terceiros:</strong> resultados de busca, títulos, datas, duração e contagens usados para escolher assuntos. <strong>Essa coleta está suspensa</strong>; parte dos dados antigos foi apagada e o restante aguarda revisão.</li>
-</ul>
+<h3>Canal próprio (em uso, autorizado pelo dono do canal)</h3>
+<p>Identificador, nome, estatísticas, vídeos, metadados, visibilidade e relatórios de desempenho (visualizações, tempo de exibição, retenção, origens de tráfego, curtidas, comentários, compartilhamentos e inscritos). Para publicar: identificadores e links, o que foi enviado, o andamento de cada etapa e o comentário do canal; para não repetir um comentário, o aplicativo lê os comentários do vídeo. Também os tokens OAuth e o estado da conexão.</p>
+<h3>Monitor de vídeos de destaque (planejado)</h3>
+<p>Existe apenas um protótipo local com dados inventados, que não acessa o YouTube. A intenção é comparar, dentro de um canal público escolhido à mão, as visualizações de um vídeo recente com as de outros vídeos do mesmo canal, para ajudar a escolher assuntos de vídeos originais. Essa comparação seria uma métrica própria, não fornecida pelo YouTube, e não será calculada sobre dados reais sem a autorização exigida.</p>
+<h3>Dados de outros canais (coleta suspensa)</h3>
+<p>No passado, um script do projeto coletou pela YouTube Data API dados públicos de outros canais (resultados de busca, títulos, datas, duração e contagens) e calculou comparações entre vídeos. A coleta está suspensa desde 28/12/2026. Em 31/12/2026, a maior parte desses arquivos foi excluída ou reduzida. Alguns ainda aguardam revisão, e documentos e cópias podem conter informações derivadas deles. Em 09/12/2026, um script também leu páginas públicas do YouTube com a ferramenta yt-dlp, fora da API, para obter dimensões e duração de vídeos, sem baixar mídia; isso não será repetido.</p>
 <p>Os arquivos ficam no computador do operador e o aplicativo não os criptografa. Resumos e números de desempenho também são anotados em um repositório privado no GitHub.</p>
 
 <h2>Uso e compartilhamento</h2>
 <p>Os dados servem só para publicar no canal, acompanhar o desempenho dele e escolher assuntos. Não são vendidos, não são usados em publicidade e não são publicados por este aplicativo como base de dados.</p>
-<p>O operador usa assistentes de inteligência artificial de terceiros, como o Claude (Anthropic) e o Codex (OpenAI), para operar o aplicativo e analisar os resultados. Os dados que esses assistentes leem, inclusive métricas do canal, são processados pelos respectivos fornecedores conforme os termos e as configurações da conta do operador. A documentação do projeto fica no GitHub. O Google recebe o que é enviado pelas APIs.</p>
+<p>O operador usa assistentes de inteligência artificial de terceiros, como o Claude (Anthropic) e o Codex (OpenAI), para operar o aplicativo e analisar os resultados. Os dados que esses assistentes leem, inclusive métricas do canal, são processados pelos respectivos fornecedores conforme os termos e as configurações da conta do operador. A documentação do projeto fica no GitHub. O Google recebe o que é enviado pelas APIs. GitHub, Google e os fornecedores de inteligência artificial podem processar dados em servidores fora do Brasil; o operador não verificou onde ficam.</p>
 <p>O uso das informações recebidas das APIs do Google está sujeito à <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, incluindo os requisitos de Uso Limitado. O operador se obriga a fornecê-las a esses assistentes apenas para operar o aplicativo, nunca para treinar modelos. <strong>As configurações de treino e a conformidade dos fornecedores ainda não foram verificadas</strong>; conforme a configuração da conta, um fornecedor pode usar conversas para treino.</p>
 
 <h2>Retenção</h2>
-<p>Limites que o operador se obriga a cumprir:</p>
+<p>Regras que o operador tem de seguir:</p>
 <ul>
-<li>Dados públicos de terceiros, incluindo estatísticas: no máximo 30 dias.</li>
+<li>Dados públicos de outros canais, incluindo estatísticas: no máximo 30 dias.</li>
 <li>Métricas e estatísticas do próprio canal: enquanto necessárias, confirmando a cada 30 dias que a autorização continua válida.</li>
 <li>Outros dados do próprio canal obtidos pela API, como títulos e metadados: no máximo 30 dias, depois apagados ou atualizados.</li>
 <li>Tokens de autorização: enquanto necessários para a finalidade autorizada.</li>
 </ul>
-<p><strong>Estado atual:</strong> nem todos esses limites são cumpridos hoje. A exclusão é acionada manualmente pelo operador, e há dados antigos que ainda precisam ser revisados. O registro de publicação (o que foi enviado e os identificadores dos vídeos) é preservado como histórico e para evitar envio duplicado.</p>
+<p><strong>Situação hoje:</strong> a exclusão é manual, há dados antigos por revisar e nem todos esses prazos são cumpridos. O registro de publicação é preservado como histórico e para evitar envio duplicado.</p>
 
-<h2>Revogação e exclusão</h2>
-<p>O acesso do aplicativo pode ser revogado em <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>. A revogação impede novas chamadas, mas não apaga por si só os arquivos já guardados.</p>
-<p>O operador, ou qualquer pessoa que se considere afetada, pode pedir a exclusão pelo e-mail abaixo. O operador responde e conclui a exclusão dos dados relacionados em até 7 dias corridos após o pedido ou a revogação, incluindo arquivos locais, cópias de segurança e anotações no repositório privado. O registro de publicação é mantido para evitar envio duplicado e é removido quando o pedido o incluir.</p>
+<h2>Seus direitos, revogação e exclusão</h2>
+<p>Qualquer pessoa que se considere afetada, como o responsável por um canal, pode perguntar quais dados existem sobre ela e pedir correção ou exclusão, pelo e-mail abaixo.</p>
+<p>O acesso do aplicativo à conta Google pode ser revogado em <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>. A revogação impede novas chamadas, mas não apaga por si só os arquivos já guardados.</p>
+<p>As regras dos YouTube API Services exigem a exclusão em até 7 dias corridos após um pedido ou uma revogação feita pelo próprio aplicativo, e em até 30 dias corridos após a revogação na página de segurança do Google. O aplicativo tem um comando local de revogação que, ao registrar o pedido, bloqueia novos acessos, pede a revogação ao Google e prepara o plano de exclusão. Esse comando foi testado somente com dados simulados, <strong>nunca com uma conexão real</strong>. A exclusão exige confirmação do operador, e o operador <strong>ainda não verificou se consegue cumprir esses prazos em cópias de segurança e no histórico do repositório privado</strong>. São pendências abertas.</p>
 <p>Vídeos e comentários publicados no YouTube são apagados separadamente, no YouTube Studio.</p>
 
 <h2>Este site</h2>
